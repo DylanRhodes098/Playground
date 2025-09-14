@@ -1,0 +1,21 @@
+{
+  "name": "playground",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:next": "pnpm --filter next-sandbox dev",
+    "dev:react": "pnpm --filter react-sandbox dev",
+    "dev:express": "pnpm --filter express-api dev",
+    "dev:all": "concurrently -n NEXT,VITE,API -c auto \"pnpm:dev:next\" \"pnpm:dev:vite\" \"pnpm:dev:api\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.16.1",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "eslint": "^9.35.0"
+  }
+}
